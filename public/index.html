@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multiplayer</title>
+  <link rel="icon" type="image/x-icon" href="./icon.ico">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="counterContainer">
+    <h1 class="no-border">Waiting...</h1>
+  </div>
+
+  <button id="turn" class="btn">תור חדש יא בלש</button>
+  <button id="store">וואלה טוב לי</button>
+
+  <!--
+  <div id="colorDisplay"></div>
+  <input type="color" id="colorPicker">
+  -->
+
+  <div class="card-container">
+    <h2 id="cardName"></h2>
+    <div id="card" class="card">
+      <img id="card-img" src="" alt="Card image">
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="dice"></div>
+    <button id="reroll-btn" class="reRoll">גלגלותה מחדש (מה שמסומן)</button>
+    <button id="sort-btn">כדי שיהיה יפה</button>
+  </div>
+
+  <h2 id="calcPoints" dir="rtl">נקודות: </h2>
+  <h1 id="misc">למקולקלים ששכחו</h1>
+  <div id="btnCt">
+    <button id="הוראות">קלפי הגורל</button>
+    <button id="נקודות">נקודות</button>
+  </div>
+
+  <div id="modalInstructions" class="modal">
+    <span class="close">&times;</span>
+    <img id="img01" class="modal-content">
+  </div>
+  <div id="modalPoints" class="modal">
+    <span class="close">&times;</span>
+    <img id="img02" class="modal-content">
+  </div>
+  
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="./client.js"></script>
+</body>
+</html>
